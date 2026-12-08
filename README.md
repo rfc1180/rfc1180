@@ -28,6 +28,8 @@ Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, an
 | [**portkill**](https://github.com/rfc1180/portkill) | Inspect, watch & safely kill processes occupying local TCP ports (macOS & Linux) | Node.js |
 | [**linkrot**](https://github.com/rfc1180/linkrot) | Fast concurrent dead-link checker for Markdown files, READMEs & docs | Python |
 | [**gitpulse**](https://github.com/rfc1180/gitpulse) | Instant local git repository analytics, activity sparkline, churn hotspots & bus factor | Go |
+| [**mdtoc**](https://github.com/rfc1180/mdtoc) | Generate & CI-check GitHub-compatible Markdown tables of contents | Go |
+| [**robotslint**](https://github.com/rfc1180/robotslint) | Audit `robots.txt`, AI crawler rules (`GPTBot`, `ClaudeBot`) & sitemaps | Python |
 
 ## Databases, Data & Pipelines
 
@@ -46,6 +48,8 @@ Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, an
 | [**certwatch**](https://github.com/rfc1180/certwatch) | Bulk SSL/TLS certificate expiry checker, chain validator & SAN auditor | Go |
 | [**dnsdiff**](https://github.com/rfc1180/dnsdiff) | Compare DNS records across nameservers & verify global propagation | Python |
 | [**jwtpeek**](https://github.com/rfc1180/jwtpeek) | Offline JWT decoder, expiry checker & HS/RS/ES signature verifier | Go |
+| [**headerscan**](https://github.com/rfc1180/headerscan) | Audit HTTP security headers, cookies & redirect chains (A+ to F grade) | Go |
+| [**sshlint**](https://github.com/rfc1180/sshlint) | Security & permissions linter for `~/.ssh/config` and `sshd_config` | Python |
 | [**envguard**](https://github.com/rfc1180/envguard) | Validate `.env` files, catch leaked secrets & generate safe `.env.example` templates | Node.js |
 | [**envdiff**](https://github.com/rfc1180/envdiff) | Compare `.env` files across dev/staging/prod safely via SHA-256 hashes without printing secrets | Python |
 | [**dockaudit**](https://github.com/rfc1180/dockaudit) | Offline static security & bloat linter for `Dockerfile` and `docker-compose.yml` | Python |
@@ -56,5 +60,5 @@ Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, an
 
 ```bash
 brew tap rfc1180/tap
-brew install rfc1180/tap/hookbox rfc1180/tap/httpprobe rfc1180/tap/certwatch rfc1180/tap/jwtpeek rfc1180/tap/gitpulse
+brew install rfc1180/tap/hookbox rfc1180/tap/httpprobe rfc1180/tap/certwatch rfc1180/tap/jwtpeek rfc1180/tap/gitpulse rfc1180/tap/headerscan rfc1180/tap/mdtoc
 ```
