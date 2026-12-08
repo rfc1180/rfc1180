@@ -32,6 +32,7 @@ Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, an
 | [**robotslint**](https://github.com/rfc1180/robotslint) | Audit `robots.txt`, AI crawler rules (`GPTBot`, `ClaudeBot`) & sitemaps | Python |
 | [**semtag**](https://github.com/rfc1180/semtag) | Conventional Commits SemVer bumper, changelog generator & commit CI checker | Python |
 | [**cidrkit**](https://github.com/rfc1180/cidrkit) | IPv4/IPv6 CIDR subnet math, splitting, merging & VPC overlap checker | Go |
+| [**urlkit**](https://github.com/rfc1180/urlkit) | Parse, edit, strip tracking params (`utm_*`, `fbclid`) & encode/decode URLs | Go |
 
 ## Databases, Data & Pipelines
 
@@ -41,6 +42,7 @@ Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, an
 | [**csvsql**](https://github.com/rfc1180/csvsql) | Query CSV, TSV & JSONL files directly with SQLite SQL in one command | Python |
 | [**csvlint**](https://github.com/rfc1180/csvlint) | Streaming CSV/TSV auditor, schema/type-drift detector & normalizer | Python |
 | [**jsonlkit**](https://github.com/rfc1180/jsonlkit) | Inspect, filter, validate, sample, deduplicate & convert JSONL / NDJSON files | Python |
+| [**icalpeek**](https://github.com/rfc1180/icalpeek) | Inspect, filter & convert `.ics` calendar invites with meeting links & timezones | Python |
 
 ## Security, Email & DevOps
 
@@ -54,6 +56,8 @@ Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, an
 | [**sshlint**](https://github.com/rfc1180/sshlint) | Security & permissions linter for `~/.ssh/config` and `sshd_config` | Python |
 | [**certgen**](https://github.com/rfc1180/certgen) | Instant local dev TLS certificates & private CAs with SANs | Go |
 | [**ghacheck**](https://github.com/rfc1180/ghacheck) | Security & hygiene linter for GitHub Actions workflows | Python |
+| [**depscan**](https://github.com/rfc1180/depscan) | Offline dependency hygiene & supply-chain linter (`package.json`, `pyproject.toml`, `go.mod`) | Python |
+| [**hashdir**](https://github.com/rfc1180/hashdir) | Deterministic directory SHA-256 hashing, manifest sealing & integrity checks | Go |
 | [**envguard**](https://github.com/rfc1180/envguard) | Validate `.env` files, catch leaked secrets & generate safe `.env.example` templates | Node.js |
 | [**envdiff**](https://github.com/rfc1180/envdiff) | Compare `.env` files across dev/staging/prod safely via SHA-256 hashes without printing secrets | Python |
 | [**dockaudit**](https://github.com/rfc1180/dockaudit) | Offline static security & bloat linter for `Dockerfile` and `docker-compose.yml` | Python |
@@ -64,5 +68,5 @@ Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, an
 
 ```bash
 brew tap rfc1180/tap
-brew install rfc1180/tap/hookbox rfc1180/tap/httpprobe rfc1180/tap/certwatch rfc1180/tap/jwtpeek rfc1180/tap/gitpulse rfc1180/tap/headerscan rfc1180/tap/mdtoc rfc1180/tap/certgen rfc1180/tap/cidrkit
+brew install rfc1180/tap/hookbox rfc1180/tap/httpprobe rfc1180/tap/certwatch rfc1180/tap/jwtpeek rfc1180/tap/gitpulse rfc1180/tap/headerscan rfc1180/tap/mdtoc rfc1180/tap/certgen rfc1180/tap/cidrkit rfc1180/tap/urlkit rfc1180/tap/hashdir
 ```
