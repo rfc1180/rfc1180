@@ -27,6 +27,7 @@ Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, an
 | [**openapifake**](https://github.com/rfc1180/openapifake) | Instant local HTTP mock server generated from any OpenAPI 3.x JSON spec | Python |
 | [**portkill**](https://github.com/rfc1180/portkill) | Inspect, watch & safely kill processes occupying local TCP ports (macOS & Linux) | Node.js |
 | [**linkrot**](https://github.com/rfc1180/linkrot) | Fast concurrent dead-link checker for Markdown files, READMEs & docs | Python |
+| [**gitpulse**](https://github.com/rfc1180/gitpulse) | Instant local git repository analytics, activity sparkline, churn hotspots & bus factor | Go |
 
 ## Databases, Data & Pipelines
 
@@ -34,6 +35,7 @@ Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, an
 | --- | --- | --- |
 | [**sqlitediff**](https://github.com/rfc1180/sqlitediff) | Compare two SQLite databases (schema & row data) & generate executable SQL migrations (+ MCP server) | Python |
 | [**csvsql**](https://github.com/rfc1180/csvsql) | Query CSV, TSV & JSONL files directly with SQLite SQL in one command | Python |
+| [**csvlint**](https://github.com/rfc1180/csvlint) | Streaming CSV/TSV auditor, schema/type-drift detector & normalizer | Python |
 | [**jsonlkit**](https://github.com/rfc1180/jsonlkit) | Inspect, filter, validate, sample, deduplicate & convert JSONL / NDJSON files | Python |
 
 ## Security, Email & DevOps
@@ -42,6 +44,8 @@ Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, an
 | --- | --- | --- |
 | [**mailcheck**](https://github.com/rfc1180/mailcheck) | Audit email deliverability DNS records (MX, SPF, DKIM, DMARC, PTR/FCrDNS) (+ MCP server) | Python |
 | [**certwatch**](https://github.com/rfc1180/certwatch) | Bulk SSL/TLS certificate expiry checker, chain validator & SAN auditor | Go |
+| [**dnsdiff**](https://github.com/rfc1180/dnsdiff) | Compare DNS records across nameservers & verify global propagation | Python |
+| [**jwtpeek**](https://github.com/rfc1180/jwtpeek) | Offline JWT decoder, expiry checker & HS/RS/ES signature verifier | Go |
 | [**envguard**](https://github.com/rfc1180/envguard) | Validate `.env` files, catch leaked secrets & generate safe `.env.example` templates | Node.js |
 | [**envdiff**](https://github.com/rfc1180/envdiff) | Compare `.env` files across dev/staging/prod safely via SHA-256 hashes without printing secrets | Python |
 | [**dockaudit**](https://github.com/rfc1180/dockaudit) | Offline static security & bloat linter for `Dockerfile` and `docker-compose.yml` | Python |
@@ -52,5 +56,5 @@ Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, an
 
 ```bash
 brew tap rfc1180/tap
-brew install rfc1180/tap/hookbox rfc1180/tap/httpprobe rfc1180/tap/certwatch
+brew install rfc1180/tap/hookbox rfc1180/tap/httpprobe rfc1180/tap/certwatch rfc1180/tap/jwtpeek rfc1180/tap/gitpulse
 ```
