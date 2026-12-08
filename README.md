@@ -1,13 +1,44 @@
 # rfc1180
 
-Zero-dependency, single-purpose CLI tools & MCP servers built for developers, DevOps, and AI coding agents.  
-Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, and designed to work cleanly in pipes, scripts, and agent workflows (`--json` / `--mcp`).
+![Tools](https://img.shields.io/badge/CLI_tools-41-blue)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue)
 
-## AI Agents & MCP
+**Zero-dependency, single-purpose CLI tools & MCP servers** for developers, DevOps, and AI coding agents.  
+Every tool is stdlib-only (Python / Go / Node.js), CI-tested, and built for pipes, scripts, and agents (`--json`, `NO_COLOR`, `--mcp`).
+
+## Start Here — Top 5
+
+| Tool | Why people use it | Try in one line |
+| --- | --- | --- |
+| [**mcplint**](https://github.com/rfc1180/mcplint) | Lint MCP configs (Claude, Cursor, VS Code, Windsurf) + SARIF & token budgets | `uvx --from git+https://github.com/rfc1180/mcplint.git mcplint` |
+| [**hookbox**](https://github.com/rfc1180/hookbox) | Catch, inspect, verify HMAC, export `curl` & replay webhooks locally | `brew install rfc1180/tap/hookbox && hookbox` |
+| [**mailcheck**](https://github.com/rfc1180/mailcheck) | Full email DNS audit (MX, SPF, DKIM, DMARC, MTA-STS, TLS-RPT, PTR) | `uvx --from git+https://github.com/rfc1180/mailcheck.git mailcheck example.com` |
+| [**sqlitediff**](https://github.com/rfc1180/sqlitediff) | Diff two SQLite DBs (schema + rows) & generate SQL migrations | `uvx --from git+https://github.com/rfc1180/sqlitediff.git sqlitediff a.db b.db` |
+| [**jwtpeek**](https://github.com/rfc1180/jwtpeek) | Offline JWT decoder, expiry checker, JWKS/PEM verifier & dev signer | `brew install rfc1180/tap/jwtpeek && pbpaste \| jwtpeek` |
+
+## Quick Install
+
+- **Go tools (macOS / Linux via [homebrew-tap](https://github.com/rfc1180/homebrew-tap)):**
+  ```bash
+  brew tap rfc1180/tap
+  brew install rfc1180/tap/hookbox rfc1180/tap/httpprobe rfc1180/tap/certwatch rfc1180/tap/jwtpeek rfc1180/tap/gitpulse rfc1180/tap/headerscan rfc1180/tap/mdtoc rfc1180/tap/certgen rfc1180/tap/cidrkit rfc1180/tap/urlkit rfc1180/tap/hashdir
+  ```
+- **Python tools (zero-install trial with `uv`):**
+  ```bash
+  uvx --from git+https://github.com/rfc1180/<tool>.git <tool> --help
+  ```
+- **Node.js tools:** `npm install -g github:rfc1180/<tool>`
+
+---
+
+## Full Catalog
+
+### AI Agents & MCP (10)
 
 | Tool | What it solves | Stack |
 | --- | --- | --- |
-| [**mcplint**](https://github.com/rfc1180/mcplint) | Lint `.mcp.json` / Cursor / Claude configs & audit `tools/list` token budgets (+ built-in MCP server) | Python |
+| [**mcplint**](https://github.com/rfc1180/mcplint) | Lint `.mcp.json` / Cursor / Claude / VS Code configs, SARIF & `tools/list` token budgets (+ MCP server) | Python |
 | [**mcpgate**](https://github.com/rfc1180/mcpgate) | Security firewall, `--readonly` policy proxy, tool allow/deny filter & JSONL auditor for any MCP server | Python |
 | [**tokencut**](https://github.com/rfc1180/tokencut) | Count codebase tokens, find context-window bloat, estimate LLM costs & generate `.llmignore` (+ MCP server) | Python |
 | [**agentprofile**](https://github.com/rfc1180/agentprofile) | Switch profiles/accounts for Claude Desktop, Cursor, Codex & `.mcp.json` in one command | Python |
@@ -18,11 +49,11 @@ Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, an
 | [**promptbench**](https://github.com/rfc1180/promptbench) | Prompt evaluation, regression assertions & latency benchmarks for OpenAI-compatible / Grok APIs | Python |
 | [**llmdiff**](https://github.com/rfc1180/llmdiff) | Compare LLM outputs & prompt variations side-by-side with latency and token metrics | Python |
 
-## Local Dev, Networking & APIs
+### Local Dev, Networking & APIs (11)
 
 | Tool | What it solves | Stack |
 | --- | --- | --- |
-| [**hookbox**](https://github.com/rfc1180/hookbox) | Catch, inspect, store, verify HMAC & replay webhooks locally | Go |
+| [**hookbox**](https://github.com/rfc1180/hookbox) | Catch, inspect, store, verify HMAC, export `curl` & replay webhooks locally | Go |
 | [**httpprobe**](https://github.com/rfc1180/httpprobe) | Concurrent HTTP/API latency profiler (DNS, TLS, TTFB, p50/p95/p99) & CI SLA gates | Go |
 | [**openapifake**](https://github.com/rfc1180/openapifake) | Instant local HTTP mock server generated from any OpenAPI 3.x JSON spec | Python |
 | [**portkill**](https://github.com/rfc1180/portkill) | Inspect, watch & safely kill processes occupying local TCP ports (macOS & Linux) | Node.js |
@@ -34,7 +65,7 @@ Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, an
 | [**cidrkit**](https://github.com/rfc1180/cidrkit) | IPv4/IPv6 CIDR subnet math, splitting, merging & VPC overlap checker | Go |
 | [**urlkit**](https://github.com/rfc1180/urlkit) | Parse, edit, strip tracking params (`utm_*`, `fbclid`) & encode/decode URLs | Go |
 
-## Databases, Data & Pipelines
+### Databases, Data & Pipelines (5)
 
 | Tool | What it solves | Stack |
 | --- | --- | --- |
@@ -44,14 +75,14 @@ Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, an
 | [**jsonlkit**](https://github.com/rfc1180/jsonlkit) | Inspect, filter, validate, sample, deduplicate & convert JSONL / NDJSON files | Python |
 | [**icalpeek**](https://github.com/rfc1180/icalpeek) | Inspect, filter & convert `.ics` calendar invites with meeting links & timezones | Python |
 
-## Security, Email & DevOps
+### Security, Email & DevOps (15)
 
 | Tool | What it solves | Stack |
 | --- | --- | --- |
-| [**mailcheck**](https://github.com/rfc1180/mailcheck) | Audit email deliverability DNS records (MX, SPF, DKIM, DMARC, PTR/FCrDNS) (+ MCP server) | Python |
+| [**mailcheck**](https://github.com/rfc1180/mailcheck) | Audit email deliverability DNS records (MX, SPF, DKIM, DMARC, MTA-STS, TLS-RPT, PTR) (+ MCP server) | Python |
 | [**certwatch**](https://github.com/rfc1180/certwatch) | Bulk SSL/TLS certificate expiry checker, chain validator & SAN auditor | Go |
 | [**dnsdiff**](https://github.com/rfc1180/dnsdiff) | Compare DNS records across nameservers & verify global propagation | Python |
-| [**jwtpeek**](https://github.com/rfc1180/jwtpeek) | Offline JWT decoder, expiry checker & HS/RS/ES signature verifier | Go |
+| [**jwtpeek**](https://github.com/rfc1180/jwtpeek) | Offline JWT decoder, expiry checker, JWKS/PEM verifier & HS256 dev signer | Go |
 | [**headerscan**](https://github.com/rfc1180/headerscan) | Audit HTTP security headers, cookies & redirect chains (A+ to F grade) | Go |
 | [**sshlint**](https://github.com/rfc1180/sshlint) | Security & permissions linter for `~/.ssh/config` and `sshd_config` | Python |
 | [**certgen**](https://github.com/rfc1180/certgen) | Instant local dev TLS certificates & private CAs with SANs | Go |
@@ -63,10 +94,3 @@ Every tool is lightweight, stdlib-only (Python / Go / Node.js), tested in CI, an
 | [**dockaudit**](https://github.com/rfc1180/dockaudit) | Offline static security & bloat linter for `Dockerfile` and `docker-compose.yml` | Python |
 | [**cronpeek**](https://github.com/rfc1180/cronpeek) | Explain 5-field cron expressions, preview next run times & audit crontabs for collisions | Python |
 | [**brewkeep**](https://github.com/rfc1180/brewkeep) | Safe macOS Homebrew scheduled auto-updater & `launchd` manager | Python |
-
-## Homebrew Tap (macOS / Linux)
-
-```bash
-brew tap rfc1180/tap
-brew install rfc1180/tap/hookbox rfc1180/tap/httpprobe rfc1180/tap/certwatch rfc1180/tap/jwtpeek rfc1180/tap/gitpulse rfc1180/tap/headerscan rfc1180/tap/mdtoc rfc1180/tap/certgen rfc1180/tap/cidrkit rfc1180/tap/urlkit rfc1180/tap/hashdir
-```
