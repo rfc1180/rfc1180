@@ -1,6 +1,6 @@
 # rfc1180
 
-![Tools](https://img.shields.io/badge/CLI_tools-43-blue)
+![Tools](https://img.shields.io/badge/CLI_tools-57-blue)
 ![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue)
 
@@ -22,7 +22,7 @@ Every tool is stdlib-only (Python / Go / Node.js), CI-tested, and built for pipe
 - **Go tools (macOS / Linux via [homebrew-tap](https://github.com/rfc1180/homebrew-tap)):**
   ```bash
   brew tap rfc1180/tap
-  brew install rfc1180/tap/hookbox rfc1180/tap/httpprobe rfc1180/tap/certwatch rfc1180/tap/jwtpeek rfc1180/tap/gitpulse rfc1180/tap/headerscan rfc1180/tap/mdtoc rfc1180/tap/certgen rfc1180/tap/cidrkit rfc1180/tap/urlkit rfc1180/tap/hashdir rfc1180/tap/timekit
+  brew install rfc1180/tap/hookbox rfc1180/tap/httpprobe rfc1180/tap/certwatch rfc1180/tap/jwtpeek rfc1180/tap/gitpulse rfc1180/tap/headerscan rfc1180/tap/mdtoc rfc1180/tap/certgen rfc1180/tap/cidrkit rfc1180/tap/urlkit rfc1180/tap/hashdir rfc1180/tap/timekit rfc1180/tap/diskhog
   ```
 - **Python tools (zero-install trial with `uv`):**
   ```bash
@@ -65,6 +65,8 @@ Every tool is stdlib-only (Python / Go / Node.js), CI-tested, and built for pipe
 | [**cidrkit**](https://github.com/rfc1180/cidrkit) | IPv4/IPv6 CIDR subnet math, splitting, merging & VPC overlap checker | Go |
 | [**urlkit**](https://github.com/rfc1180/urlkit) | Parse, edit, strip tracking params (`utm_*`, `fbclid`) & encode/decode URLs | Go |
 | [**timekit**](https://github.com/rfc1180/timekit) | Unix/ISO-8601 timestamp converter, multi-timezone world clock & duration math | Go |
+| [**diskhog**](https://github.com/rfc1180/diskhog) | Concurrent disk-usage analyzer & reclaimable dev bloat finder (`node_modules`, `target`, `.venv`) | Go |
+| [**regexlab**](https://github.com/rfc1180/regexlab) | Offline regex tester, capture-group inspector & static ReDoS backtracking auditor | Python |
 
 ### Databases, Data & Pipelines (5)
 
